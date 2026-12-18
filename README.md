@@ -36,7 +36,7 @@ I design **multi-agent systems** for banking and build **my own apps, from idea 
       <a href="https://nitowall.com"><img src="assets/nitowall.png" width="72" alt="NitoWall"></a><br>
       <b>NitoWall</b><br>
       <sub>Your family's wish wall: everyone writes their list and the others secretly mark "I'll get it". No duplicate presents.</sub><br>
-      <sub><a href="https://nitowall.com">Web</a> · <i>coming to the stores</i></sub>
+      <sub><a href="https://apps.apple.com/es/app/nitowall/id6847691198">App Store</a> · <a href="https://nitowall.com">Web</a></sub>
     </td>
     <td align="center" width="33%" valign="top">
       <img src="assets/zapeo.png" width="72" alt="Zapeo"><br>
