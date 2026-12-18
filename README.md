@@ -7,6 +7,8 @@
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/rodrigo-d%C3%A1vila-5b675383/">LinkedIn</a>
   &nbsp;·&nbsp;
+  <a href="https://x.com/RDavila_dev">X @RDavila_dev</a>
+  &nbsp;·&nbsp;
   <a href="mailto:rdavila92@gmail.com">rdavila92@gmail.com</a>
   &nbsp;·&nbsp;
   Madrid
