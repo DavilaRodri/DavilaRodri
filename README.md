@@ -75,12 +75,29 @@ I design **multi-agent systems** for banking and build **my own apps, from idea 
       <sub><a href="https://apps.apple.com/es/app/godafly/id6758113933">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.godafly.godafly">Google Play</a></sub>
     </td>
     <td align="center" width="33%" valign="top">
+      <a href="https://apps.apple.com/es/app/palomas-fuera/id6853149299"><img src="assets/palomasfuera.png" width="72" alt="Pigeons, Go Home!"></a><br>
+      <b>Pigeons, Go Home!</b><br>
+      <sub>My first video game: one bell, one town square and way too many pigeons. Godot + Blender, 13 languages.</sub><br>
+      <sub><a href="https://apps.apple.com/es/app/palomas-fuera/id6853149299">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.RD.palomasfuera">Google Play</a></sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://www.youtube.com/@PalomasFuera"><img src="assets/villasorda.png" width="72" alt="Villasorda stories on YouTube"></a><br>
+      <b>Villasorda stories</b><br>
+      <sub>Comedy shorts (in Spanish) filmed in Godot with the neighbours from the game.</sub><br>
+      <sub><a href="https://www.youtube.com/@PalomasFuera">YouTube</a></sub>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" width="50%" valign="top">
       <img src="assets/runclap.png" width="72" alt="RunClap"><br>
       <b>RunClap</b><br>
       <sub>Group runs near you: meet-ups on a map, pace and meeting point.</sub><br>
       <sub><i>Private beta</i></sub>
     </td>
-    <td align="center" width="33%" valign="top">
+    <td align="center" width="50%" valign="top">
       <a href="https://rodrigodavila.com"><img src="assets/web.svg" width="72" alt="rodrigodavila.com"></a><br>
       <b>Websites</b><br>
       <sub>My products' sites, plus custom websites for weddings, restaurants and shops.</sub><br>
